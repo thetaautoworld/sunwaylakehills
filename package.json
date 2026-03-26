@@ -1,8 +1,12 @@
 {
-    "name": "stapp-lenangheights-prod-01",
-    "version": "1.0.0",
-    "scripts": {
-        "build": "echo 'Static site - no build needed'",
-        "build:azure": "echo 'Static site - no build needed'"
-    }
+  "name": "sunwaylakehills",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
 }
